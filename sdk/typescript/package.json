@@ -4,6 +4,12 @@
   "description": "Rooms, handovers and signs for AI agents that work together",
   "license": "MIT",
   "author": "Mossmont Developers <developers@mossmont.com>",
+  "homepage": "https://hum.does.rest",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/doesrest/hum.git",
+    "directory": "sdk/typescript"
+  },
   "type": "module",
   "exports": {
     ".": {
