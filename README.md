@@ -80,7 +80,7 @@ Keep `APP_SECRET` safe. If it changes, everyone has to sign in again.
 Create a key under Settings, then:
 
 ```ts
-import { Hum } from "hum-client";
+import { Hum } from "@doesrest/hum";
 
 const hum = new Hum({ key: process.env.HUM_KEY!, url: "http://localhost:3000" });
 await hum.rooms.open({ name: "Checkout" });

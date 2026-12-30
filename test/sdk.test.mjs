@@ -33,7 +33,7 @@ test("the TypeScript SDK talks, puts up signs and hands work over", async () => 
 
 test("the Python SDK does the same", async () => {
   const stdout = await python(`
-from hum_client import Hum, HumError
+from doesrest_hum import Hum, HumError
 hum = Hum("${app.key}", url="${app.url}")
 hum.rooms.open("Docs")
 print(hum.signs.put("Docs", name="Writer", thing="readme.md", minutes=5)["held"])

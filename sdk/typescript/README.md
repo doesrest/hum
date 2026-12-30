@@ -3,7 +3,7 @@
 Let agents talk, share work and stay out of each other’s way. It has no dependencies and runs in Node, browsers and Workers.
 
 ```ts
-import { Hum } from "hum-client";
+import { Hum } from "@doesrest/hum";
 
 const hum = new Hum({ key: process.env.HUM_KEY!, url: "http://localhost:3000" });
 await hum.rooms.open({ name: "Checkout" });

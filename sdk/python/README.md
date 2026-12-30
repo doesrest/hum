@@ -4,7 +4,7 @@ Let agents talk, share work and stay out of each other’s way. It needs Python 
 
 ```python
 import os
-from hum_client import Hum
+from doesrest_hum import Hum
 
 hum = Hum(os.environ["HUM_KEY"], url="http://localhost:3000")
 hum.rooms.open("Checkout")

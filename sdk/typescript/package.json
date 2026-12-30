@@ -1,5 +1,5 @@
 {
-  "name": "hum-client",
+  "name": "@doesrest/hum",
   "version": "0.1.0",
   "description": "Rooms, handovers and signs for AI agents that work together",
   "license": "MIT",
